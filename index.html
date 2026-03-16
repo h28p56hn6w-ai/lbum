@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUestro Albúm De Fotos🎀</title>
+    <style>
+        :root {
+            --pink-primary: #ffb7d5;
+            --pink-dark: #ff85b3;
+            --white-kitty: #ffffff;
+        }
+
+        body {
+            background-color: #fff0f5;
+            background-image: radial-gradient(#ffdae9 2px, transparent 2px);
+            background-size: 30px 30px; /* Fondo de puntitos sutiles */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border: 4px dashed var(--pink-dark);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            position: relative;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        h1 {
+            color: var(--pink-dark);
+            margin: 0;
+            font-size: 1.5rem;
+            text-shadow: 2px 2px white;
+        }
+
+        /* Moños decorativos */
+        .bow {
+            font-size: 30px;
+            position: absolute;
+        }
+        .bow-l { left: -20px; top: -20px; transform: rotate(-20deg); }
+        .bow-r { right: -20px; top: -20px; transform: rotate(20deg); }
+
+        /* Contenedor de Galería */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            width: 100%;
+            max-width: 1000px;
+        }
+
+        /* Tarjeta de Foto */
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 8px 15px rgba(255, 133, 179, 0.3);
+            width: 85%; /* Optimizado para móvil */
+            max-width: 280px;
+            position: relative;
+            transition: transform 0.3s;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .photo-card img {
+            width: 100%;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .caption {
+            text-align: center;
+            color: var(--pink-dark);
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* Mini Kittys por todas partes */
+        .mini-kitty {
+            position: fixed;
+            font-size: 25px;
+            z-index: -1;
+            user-select: none;
+            opacity: 0.7;
+        }
+
+        /* Elementos flotantes animados */
+        .floating-heart {
+            position: absolute;
+            color: var(--pink-dark);
+            animation: float 3s infinite ease-in-out;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* Ajustes para Celular */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.2rem; }
+            .photo-card { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="mini-kitty" style="top: 10%; left: 5%;">🐱</div>
+    <div class="mini-kitty" style="top: 40%; right: 5%;">🎀</div>
+    <div class="mini-kitty" style="bottom: 10%; left: 8%;">🐱</div>
+    <div class="mini-kitty" style="top: 70%; right: 10%;">💗</div>
+
+    <header>
+        <div class="bow bow-l">🎀</div>
+        <h1>Nuestro Álbum de Amor</h1>
+        <div class="bow bow-r">🎀</div>
+        <p style="color: #ff85b3; font-size: 12px;">¡! 💕</p>
+    </header>
+
+    <div class="gallery">
+        <div class="photo-card">
+            <div class="floating-heart" style="top: -10px; right: 10px;">💖</div>
+            <img src="fotos/WhatsApp Image 2026-03-11 at 2.56.36 PM (1).jpeg" alt="Kitty 1">
+            <div class="caption">🎀</div>
+        </div>
+
+        <div class="photo-card">
+            <div class="floating-heart" style="top: -5px; left: -5px;">💗</div>
+            <img src="fotos/WhatsApp Image 2026-03-11 at 2.56.36 PM (2).jpeg" alt="Kitty 2">
+            <div class="caption"> 💞</div>
+        </div>
+
+        <div class="photo-card">
+            <div class="floating-heart" style="bottom: 10px; right: -10px;">💝</div>
+            <img src="fotos/WhatsApp Image 2026-03-11 at 2.56.36 PM.jpeg" alt="Kitty 3">
+            <div class="caption"> ✨</div>
+        </div>
+
+        <div class="photo-card">
+            <img src="fotos/WhatsApp Image 2026-03-11 at 2.56.37 PM (1).jpeg" alt="Kitty 4">
+            <div class="caption"></div>
+        </div>
+       
+        <div class="photo-card">
+            <img src="fotos/WhatsApp Image 2026-03-11 at 2.56.37 PM (2).jpeg" alt="Kitty 4">
+            <div class="caption"></div>
+        </div>
+
+        <div class="photo-card">
+            <img src="fotos/WhatsApp Image 2026-03-11 at 2.56.37 PM.jpeg" alt="Kitty 4">
+            <div class="caption"></div>
+        </div>
+    </div>
+
+    <footer style="margin-top: 40px; color: var(--pink-dark); font-size: 14px;">
+        Hecho con 🎀 mucho amor
+    </footer>
+
+</body>
+</html>
+   <audio id="miMusica" loop>
+  <source src="hlriz.mp3" type="audio/mpeg">
+  Tu navegador no soporta el elemento de audio.
+</audio>
+
+<button id="btnMusica" style="position: fixed; bottom: 20px; right: 20px; z-index: 999;">
+  🎵 Tocar para música
+</button>
+<script src="script.js">
+</script>
+</body>
+</html>
